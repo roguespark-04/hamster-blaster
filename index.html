@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamster Blaster</title>
+<meta property="og:title" content="Hamster Blaster">
+<meta property="og:description" content="Spin the Hamster Blaster around in 3D.">
+<meta property="og:image" content="poster.jpg">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+<style>
+  html,body{margin:0;height:100%;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2a2c2f}
+  header{position:absolute;top:0;left:0;right:0;text-align:center;padding:18px 12px 0;pointer-events:none;z-index:2}
+  h1{margin:0;font-size:clamp(26px,4vw,40px);letter-spacing:.5px}
+  h1 span{color:#9fb800}
+  p{margin:6px 0 0;font-size:14px;color:#777}
+  model-viewer{width:100%;height:100vh;background:#fff;--poster-color:#fff}
+</style>
+</head>
+<body>
+<header><h1>Hamster <span>Blaster</span></h1><p>Drag to spin &middot; scroll or pinch to zoom</p></header>
+<model-viewer src="hamster_blaster.glb" poster="poster.jpg" alt="3D model of the Hamster Blaster toy"
+  camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="4000" rotation-per-second="12deg"
+  camera-orbit="-30deg 72deg auto" environment-image="neutral" exposure="0.85" shadow-intensity="0.6" shadow-softness="1"
+  interaction-prompt="auto"></model-viewer>
+</body>
+</html>
